@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+app/config/database.local.php
+*.log
+*.pem
+*.key
+*.sql.gz
+vendor/
