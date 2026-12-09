@@ -354,3 +354,19 @@ td, th {
     color: #b91c1c;
 }
 
+
+.change-status.cancelled {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+table details {
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+table summary {
+    cursor: pointer;
+    color: #2563eb;
+}
+
