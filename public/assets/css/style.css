@@ -293,3 +293,64 @@ td, th {
     color: #475569;
 }
 
+
+.change-card {
+    padding: 22px;
+    margin: 20px 0;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #f8fafc;
+}
+
+.change-card h3 {
+    margin: 8px 0;
+}
+
+.change-card details {
+    margin: 20px 0;
+    padding: 15px;
+    background: white;
+    border-radius: 7px;
+}
+
+.change-card summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+.change-status {
+    display: inline-block;
+    padding: 7px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.change-status.requested {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.change-status.approved,
+.change-status.completed {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.change-status.scheduled {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.change-status.in_progress {
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+.change-status.failed,
+.change-status.rejected {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+

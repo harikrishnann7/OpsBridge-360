@@ -62,6 +62,7 @@ if ($user['role'] !== 'customer') {
 
     <?php if ($user['role'] !== 'customer'): ?>
         <a href="/servers/">Server Inventory</a>
+        <a href="/changes/">Change Management</a>
     <?php endif; ?>
 
     <form action="/logout.php" method="POST">
