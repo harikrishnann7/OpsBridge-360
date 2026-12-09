@@ -64,6 +64,7 @@ if ($user['role'] !== 'customer') {
         <a href="/servers/">Server Inventory</a>
         <a href="/changes/">Change Management</a>
         <a href="/maintenance/">Maintenance Scheduling</a>
+        <a href="/status.php">Infrastructure Status</a>
 
         <?php if ($user['role'] === 'admin'): ?>
             <a href="/users/">User Management</a>
