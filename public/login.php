@@ -37,6 +37,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         $_SESSION = [];
         $_SESSION['user_id'] = (int) $user['id'];
+        $_SESSION['auth_version'] = hash(
+            'sha256', $user['password_hash']
+        );
 
         audit_log(
             (int) $user['id'],

@@ -18,14 +18,26 @@ function current_user(): ?array
     }
 
     $stmt = db()->prepare(
-        "SELECT id, name, email, role, status
+        "SELECT id, name, email, role, status, password_hash
          FROM users
          WHERE id = ? AND status = 'active'"
     );
 
     $stmt->execute([$_SESSION['user_id']]);
 
-    return $stmt->fetch() ?: null;
+    $account = $stmt->fetch();
+
+    if (!$account || !hash_equals(
+        hash('sha256', $account['password_hash']),
+        (string) ($_SESSION['auth_version'] ?? '')
+    )) {
+        $_SESSION = [];
+        return null;
+    }
+
+    unset($account['password_hash']);
+
+    return $account;
 }
 
 function require_login(): array

@@ -370,3 +370,35 @@ table summary {
     color: #2563eb;
 }
 
+
+.btn-danger {
+    background: #dc2626;
+}
+
+.btn-danger:hover {
+    background: #b91c1c;
+}
+
+.btn-success {
+    background: #16a34a;
+}
+
+.btn-success:hover {
+    background: #15803d;
+}
+
+.sidebar {
+    overflow-y: auto;
+}
+
+table details form {
+    min-width: 200px;
+    padding: 10px;
+}
+
+table details hr {
+    border: 0;
+    border-top: 1px solid #e2e8f0;
+    margin: 15px 0;
+}
+
