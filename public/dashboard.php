@@ -60,6 +60,10 @@ if ($user['role'] !== 'customer') {
 
     <a href="/incidents/">Incident Management</a>
 
+    <?php if ($user['role'] !== 'customer'): ?>
+        <a href="/servers/">Server Inventory</a>
+    <?php endif; ?>
+
     <form action="/logout.php" method="POST">
         <input type="hidden"
                name="csrf_token"

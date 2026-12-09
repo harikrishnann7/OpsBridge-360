@@ -257,3 +257,39 @@ td, th {
     font-weight: bold;
 }
 
+
+.form-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.server-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.server-status.online {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.server-status.offline {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.server-status.maintenance {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.server-status.unknown {
+    background: #e2e8f0;
+    color: #475569;
+}
+
