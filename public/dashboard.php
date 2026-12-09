@@ -58,7 +58,7 @@ if ($user['role'] !== 'customer') {
 
     <a href="/dashboard.php">Dashboard</a>
 
-    <small>Additional modules coming next</small>
+    <a href="/incidents/">Incident Management</a>
 
     <form action="/logout.php" method="POST">
         <input type="hidden"
